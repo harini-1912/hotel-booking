@@ -1,4 +1,9 @@
-import room1 from '../assets/room1.png';
+import bedroom1 from '../assets/bedroom 1.JPG';
+import bedroom2 from '../assets/bedroom 2.JPG';
+import bedroom3 from '../assets/bedroom 3.JPG';
+import balcony from '../assets/Balcony.JPG';
+import clockImage from '../assets/Clock.JPG';
+import bathroom from '../assets/bathroom.JPG';
 import food1 from '../assets/food1.png';
 import spot1 from '../assets/spot1.png';
 import { Wifi, Car, Utensils, Coffee, Wind, CreditCard, Award, MapPin } from 'lucide-react';
@@ -9,7 +14,7 @@ export const rooms = [
         name: "Royal Suite",
         description: "Experience the ultimate luxury with our Royal Suite, featuring panoramic city views and a private jacuzzi.",
         price: "₹15,000",
-        image: room1,
+        image: bedroom1, // Kept as bedroom for main view
         type: "Suite",
         amenities: ["King Bed", "City View", "Jacuzzi", "Free WiFi", "Breakfast Included"]
     },
@@ -18,7 +23,7 @@ export const rooms = [
         name: "Executive Deluxe",
         description: "Perfect for business travelers, offering a spacious work desk and high-speed internet.",
         price: "₹8,500",
-        image: room1, // Reusing for demo
+        image: bedroom2,
         type: "Deluxe",
         amenities: ["Queen Bed", "Work Desk", "Free WiFi", "Coffee Maker"]
     },
@@ -27,7 +32,7 @@ export const rooms = [
         name: "Premium Room",
         description: "A blend of comfort and style, ideal for couples seeking a romantic getaway.",
         price: "₹6,500",
-        image: room1,
+        image: bedroom3,
         type: "Premium",
         amenities: ["King Bed", "Garden View", "Free WiFi"]
     },
@@ -36,7 +41,7 @@ export const rooms = [
         name: "Family Suite",
         description: "Spacious accommodation for the whole family with separate living area.",
         price: "₹12,000",
-        image: room1,
+        image: bedroom1,
         type: "Suite",
         amenities: ["2 Queen Beds", "Living Area", "Kitchenette", "Free WiFi"]
     },
@@ -45,7 +50,7 @@ export const rooms = [
         name: "Penthouse",
         description: "Top-floor exclusivity with private terrace access and personalized butler service.",
         price: "₹25,000",
-        image: room1,
+        image: balcony, // Highlighting the terrace
         type: "Suite",
         amenities: ["King Bed", "Private Terrace", "Butler Service", "Free WiFi"]
     },
@@ -54,7 +59,7 @@ export const rooms = [
         name: "Standard Double",
         description: "Comfortable and affordable, perfect for short stays.",
         price: "₹4,500",
-        image: room1,
+        image: bedroom3,
         type: "Standard",
         amenities: ["Double Bed", "Free WiFi", "TV"]
     },
@@ -63,7 +68,7 @@ export const rooms = [
         name: "Business Suite",
         description: "Tailored for productivity and relaxation.",
         price: "₹9,500",
-        image: room1,
+        image: bedroom2, // Changed to bedroom2 for variety
         type: "Suite",
         amenities: ["King Bed", "Work Station", "Lounge Access", "Free WiFi"]
     }
@@ -75,7 +80,7 @@ export const amenities = [
     { icon: Utensils, name: "Fine Dining", description: "Culinary delights 24/7." },
     { icon: Coffee, name: "Coffee Shop", description: "Premium brews and snacks." },
     { icon: Wind, name: "Central AC", description: "Climate controlled comfort." },
-    { icon: Award, name: "Spa & Wellness", description: "Rejuvenate your senses." } // Added as placeholder
+    { icon: Award, name: "Spa & Wellness", description: "Rejuvenate your senses." }
 ];
 
 export const restaurantMenu = {
@@ -103,7 +108,7 @@ export const touristSpots = [
         id: 1,
         name: "Ancient Temple",
         description: "A 1000-year-old architectural marvel.",
-        image: spot1
+        image: clockImage
     },
     {
         id: 2,

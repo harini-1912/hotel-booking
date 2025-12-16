@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import heroImage from '../assets/hero.png';
+import heroImage from '../assets/hotel.JPG';
 import { ChevronDown } from 'lucide-react';
 
 const Hero = () => {

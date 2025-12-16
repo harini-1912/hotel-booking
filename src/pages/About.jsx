@@ -1,7 +1,7 @@
 import React from 'react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
-import lobbyImage from '../assets/lobby.png';
+import lobbyImage from '../assets/lobby.JPG';
 
 const About = () => {
     return (
@@ -20,7 +20,7 @@ const About = () => {
                     <div style={{ flex: 1, minWidth: '300px' }}>
                         <h2 style={{ fontFamily: 'var(--font-serif)', fontSize: '2.5rem', marginBottom: '2rem', color: 'var(--color-primary)' }}>Vision & Mission</h2>
                         <p style={{ fontSize: '1.1rem', lineHeight: '1.8', color: '#555', marginBottom: '1.5rem' }}>
-                            Established in 1985, Jayaram Hotels & Restobars began with a simple vision: to provide a home away from home with a touch of unmatched luxury. Over the decades, we have evolved into a symbol of elegance and authentic hospitality.
+                            Established in 2025, Jayaram Hotels & Restobars began with a simple vision: to provide a home away from home with a touch of unmatched luxury. Over the decades, we have evolved into a symbol of elegance and authentic hospitality.
                         </p>
                         <p style={{ fontSize: '1.1rem', lineHeight: '1.8', color: '#555' }}>
                             Our mission is to create unforgettable experiences for our guests by blending traditional warmth with modern comforts. We believe that true luxury lies in the details—the smile that greets you, the pristine comfort of your room, and the exquisite flavors on your plate.

@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import { restaurantMenu } from '../data/mockData';
-import foodImage from '../assets/food1.png';
+import foodImage from '../assets/dine-in.JPG';
 
 const Restaurant = () => {
     const [activeCategory, setActiveCategory] = useState('starters');

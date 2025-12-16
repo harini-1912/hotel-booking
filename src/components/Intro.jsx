@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import lobbyImage from '../assets/lobby.png';
+import lobbyImage from '../assets/lobby side view.JPG';
 
 const Intro = () => {
     return (
