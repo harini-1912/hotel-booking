@@ -31,7 +31,7 @@ const Hero = () => {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8, delay: 0.4 }}
                 >
-                    <h1 className="title">Jayaram Hotels<br />& Restobars</h1>
+                    <h1 className="title">JAYRAM's INN</h1>
                 </motion.div>
 
                 <motion.div

@@ -18,7 +18,7 @@ const Footer = () => {
                     <h4 style={{ fontSize: '1.1rem', marginBottom: '1.5rem', fontFamily: 'var(--font-sans)', textTransform: 'uppercase', letterSpacing: '1px' }}>Contact Us</h4>
                     <p style={{ color: '#aaa', marginBottom: '0.5rem' }}>123 Luxury Avenue, Metropolis</p>
                     <p style={{ color: '#aaa', marginBottom: '0.5rem' }}>+1 (555) 123-4567</p>
-                    <p style={{ color: '#aaa' }}>reservations@jayaramhotels.com</p>
+                    <p style={{ color: '#aaa' }}>reservations@jayramsinn.com</p>
                 </div>
 
                 {/* Links */}
